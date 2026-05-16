@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jithender Reddy | Software Engineer Portfolio</title>
+  <meta name="description" content="Jithender Reddy – Software Engineer and aspiring Full Stack Developer. Explore my projects, skills, education, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <span class="logo-bracket">&lt;</span>JR<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"   class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about"  class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-hire" id="btn-hire-nav">To Hire</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="home" class="hero-section">
+    <div class="hero-grid">
+
+      <!-- Left: Text -->
+      <div class="hero-text" id="hero-text">
+        <p class="hero-greeting">👋 Hello, I'm</p>
+        <h1 class="hero-name">Jithender<br/><span class="name-highlight">Reddy</span></h1>
+        <div class="typewriter-wrap">
+          <span class="type-prefix">I'm a </span>
+          <span id="typewriter" class="typewriter-text"></span>
+          <span class="type-cursor">|</span>
+        </div>
+        <p class="hero-bio">
+          Motivated B.Tech 3rd-year student (Computer Science Engineer(AI), 2028) with a strong
+          academic record (CGPA 8.6) and hands-on experience building web applications
+          using HTML, CSS, and JavaScript. Proficient in C, Java, and Python with a
+          good foundation in Data Structures & Algorithms.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary" id="btn-view-work">View My Work</a>
+          <a href="#contact"  class="btn-outline"  id="btn-contact-hero">Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-target="3">0</span><span class="stat-num">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="7">0</span><span class="stat-num">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="100">0</span><span class="stat-num">%</span>
+            <span class="stat-label">Dedication</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Full Cartoon Character with Orbiting Icons -->
+      <div class="hero-visual" id="hero-visual">
+        <div class="avatar-scene" id="avatar-scene">
+          <!-- Cartoon Character -->
+          <div class="cartoon-wrap" id="avatar-card">
+            <img src="cartoon.png" alt="Jithender Reddy Cartoon" class="cartoon-img" id="avatar-img" />
+            <div class="cartoon-glow"></div>
+          </div>
+          <!-- Badge -->
+          <div class="cartoon-badge">
+            <span class="badge-dot"></span> Available for hire
+          </div>
+          <!-- Orbiting tech icons - 8 icons in 2 rings -->
+          <div class="orbit orbit-1">
+            <div class="orbit-icon" style="--delay:0s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+            </div>
+            <div class="orbit-icon" style="--delay:-2.5s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+            </div>
+            <div class="orbit-icon" style="--delay:-5s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+            </div>
+            <div class="orbit-icon" style="--delay:-7.5s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+            </div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-icon" style="--delay:0s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+            </div>
+            <div class="orbit-icon" style="--delay:-3.75s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+            </div>
+            <div class="orbit-icon" style="--delay:-7.5s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />
+            </div>
+            <div class="orbit-icon" style="--delay:-11.25s">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+ 
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-tag">Who I Am</div>
+      <h2 class="section-title">About <span class="highlight">Me</span></h2>
+
+      <div class="about-grid">
+        <div class="about-card-3d" id="about-card-3d">
+          <div class="about-card-inner">
+            <div class="about-img-frame">
+              <img src="profile.png" alt="Jithender Reddy" class="about-img" />
+              <div class="frame-glow"></div>
+            </div>
+            <div class="about-social">
+              <a href="https://github.com/jithenderreddy-77" target="_blank" rel="noopener" class="social-btn" id="social-github"  title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.31 3.435 9.817 8.205 11.405.6.111.82-.26.82-.577 0-.285-.011-1.04-.017-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .319.216.694.825.576C20.568 22.315 24 17.807 24 12.5c0-6.63-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/jithender-reddy-reddivari-b61b8b362" target="_blank" rel="noopener" class="social-btn" id="social-linkedin" title="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="https://x.com/JReddyvari" target="_blank" rel="noopener" class="social-btn" id="social-twitter" title="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.06a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.936 4.936 0 0 0 4.604 3.417 9.867 9.867 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.59z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-content">
+          <p class="about-intro">
+            I'm a <strong>B.Tech 3rd-year Computer Science student</strong> at Aditya College of Engineering
+            with a CGPA of 8.6. I enjoy building web applications using HTML, CSS, and JavaScript,
+            and I'm proficient in C, Java, and Python with a strong foundation in
+            Data Structures & Algorithms.
+          </p>
+          <p class="about-desc">
+            I'm always curious to learn new technologies, but I'm equally committed to
+            understanding fundamentals so I can adapt quickly. I take ownership of my
+            work, value feedback, and approach challenges with patience and persistence,
+            aiming to deliver solutions that are both practical and impactful.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item" id="hl-1">
+              <div class="hl-icon">🎯</div>
+              <div>
+                <strong>Problem Solver</strong>
+                <p>Turning complex challenges into clean, practical solutions</p>
+              </div>
+            </div>
+            <div class="highlight-item" id="hl-2">
+              <div class="hl-icon">🚀</div>
+              <div>
+                <strong>Quick Learner</strong>
+                <p>Committed to understanding fundamentals and adapting fast</p>
+              </div>
+            </div>
+            <div class="highlight-item" id="hl-3">
+              <div class="hl-icon">🤝</div>
+              <div>
+                <strong>Team Player</strong>
+                <p>Comfortable collaborating and adapting to team-based environments</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cta-group">
+            <button class="btn-primary" id="btn-view-resume" onclick="openDocViewer('resume')">View Resume 📄</button>
+            <button class="btn-outline" id="btn-view-cv" onclick="openDocViewer('cv')">View CV 📋</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-tag">What I Know</div>
+      <h2 class="section-title">My <span class="highlight">Tech Stack</span></h2>
+      <p class="section-sub">Technologies I've been learning and working with during my studies</p>
+
+      <div class="skills-tabs" id="skills-tabs">
+        <button class="tab-btn active" data-tab="frontend" id="tab-frontend">Web Technologies</button>
+        <button class="tab-btn" data-tab="backend"  id="tab-backend">Programming</button>
+        <button class="tab-btn" data-tab="tools"    id="tab-tools">Tools & Platforms</button>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+        <!-- Skills injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section id="education" class="section experience-section">
+    <div class="container">
+      <div class="section-tag">My Journey</div>
+      <h2 class="section-title"><span class="highlight">Education</span></h2>
+
+      <div class="timeline" id="timeline">
+
+        <div class="timeline-item" id="edu-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card tilt-card">
+            <div class="tc-graphic">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M60 20L10 45L60 70L110 45L60 20Z" stroke="currentColor" stroke-width="2" fill="none" opacity="0.15"/>
+                <path d="M25 52V80L60 95L95 80V52" stroke="currentColor" stroke-width="2" fill="none" opacity="0.12"/>
+                <line x1="110" y1="45" x2="110" y2="85" stroke="currentColor" stroke-width="2" opacity="0.1"/>
+                <circle cx="110" cy="88" r="3" fill="currentColor" opacity="0.1"/>
+                <circle cx="60" cy="45" r="8" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.08"/>
+              </svg>
+            </div>
+            <div class="tc-header">
+              <div class="tc-logo">🎓</div>
+              <div>
+                <h3 class="tc-role">B.Tech — Computer Science &amp; Engineering</h3>
+                <p class="tc-company">Aditya College of Engineering <span class="tc-location">• Madanapalli</span></p>
+              </div>
+              <span class="tc-period">2024 – 2028</span>
+            </div>
+            <div class="tc-score">CGPA: <strong>8.6 / 10.0</strong></div>
+            <ul class="tc-points">
+              <li>Studying at Aditya College of Engineering shaped not just my technical skills but also my mindset</li>
+              <li>Taught me the value of consistency, curiosity, and self-improvement</li>
+              <li>Exposure to projects and collaborative learning helped me understand how theory connects to real-world applications</li>
+            </ul>
+            <div class="tc-tags">
+              <span>DSA</span><span>Python</span><span>Web Dev</span><span>Java</span><span>C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="edu-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card tilt-card">
+            <div class="tc-graphic">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="30" width="80" height="60" rx="4" stroke="currentColor" stroke-width="2" fill="none" opacity="0.12"/>
+                <line x1="60" y1="30" x2="60" y2="90" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <path d="M35 45H55M35 55H52M35 65H50M35 75H48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
+                <path d="M68 45H85M68 55H82M68 65H80M68 75H78" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.1"/>
+                <path d="M30 25C30 25 45 20 60 25C75 30 90 25 90 25" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.08"/>
+              </svg>
+            </div>
+            <div class="tc-header">
+              <div class="tc-logo">🏫</div>
+              <div>
+                <h3 class="tc-role">Intermediate (Class XII)</h3>
+                <p class="tc-company">Sri Krishna Reddy Siddhartha Jr. College <span class="tc-location">• Madanapalli</span></p>
+              </div>
+              <span class="tc-period">2022 – 2024</span>
+            </div>
+            <div class="tc-score">Score: <strong>81.7%</strong></div>
+            <ul class="tc-points">
+              <li>Helped me understand the importance of fundamentals and discipline</li>
+              <li>Lecturers focused on conceptual clarity and consistent effort</li>
+              <li>Greatly influenced my approach to learning in later stages</li>
+            </ul>
+            <div class="tc-tags">
+              <span>Mathematics</span><span>Physics</span><span>Chemistry</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="edu-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card tilt-card">
+            <div class="tc-graphic">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="30" y="45" width="60" height="45" rx="3" stroke="currentColor" stroke-width="2" fill="none" opacity="0.12"/>
+                <path d="M60 30L30 45H90L60 30Z" stroke="currentColor" stroke-width="2" fill="none" opacity="0.12"/>
+                <rect x="50" y="65" width="20" height="25" rx="2" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.1"/>
+                <rect x="35" y="55" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1" fill="none" opacity="0.08"/>
+                <rect x="73" y="55" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1" fill="none" opacity="0.08"/>
+                <line x1="60" y1="25" x2="60" y2="18" stroke="currentColor" stroke-width="1.5" opacity="0.1"/>
+                <circle cx="60" cy="15" r="3" stroke="currentColor" stroke-width="1" fill="none" opacity="0.08"/>
+              </svg>
+            </div>
+            <div class="tc-header">
+              <div class="tc-logo">🏫</div>
+              <div>
+                <h3 class="tc-role">10th Class (SSC)</h3>
+                <p class="tc-company">Sri Chaitanya Techno School <span class="tc-location">• Madanapalli</span></p>
+              </div>
+              <span class="tc-period">2021 – 2022</span>
+            </div>
+            <div class="tc-score">Score: <strong>77.8%</strong></div>
+            <ul class="tc-points">
+              <li>Built a strong academic foundation in core subjects</li>
+              <li>Developed discipline, time management, and study habits</li>
+              <li>Participated in school-level science exhibitions and competitions</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-tag">Where I Stand</div>
+      <h2 class="section-title"><span class="highlight">Experience</span></h2>
+
+      <div class="experience-fresher tilt-card" id="exp-fresher">
+        <div class="fresher-header">
+          <div class="fresher-badge">🚀 Ready to Launch</div>
+          <h3 class="fresher-title">Passionate Fresher with Real-World Project Skills</h3>
+        </div>
+        <div class="fresher-body">
+          <p class="fresher-text">
+            As a fresher, I may not have formal industry experience yet, but I bring strong
+            academic grounding, hands-on project exposure, and a genuine willingness to learn
+            and grow. During my engineering studies, I worked on academic and mini projects that
+            helped me understand how theoretical concepts are applied in real-world scenarios.
+            I am also comfortable in learning new tools and technologies quickly and adapting
+            to team-based environments.
+          </p>
+          <div class="fresher-strengths">
+            <div class="strength-card">
+              <div class="strength-icon">🎯</div>
+              <strong>Project-Based Learning</strong>
+              <p>Built real apps from scratch during academics</p>
+            </div>
+            <div class="strength-card">
+              <div class="strength-icon">⚡</div>
+              <strong>Quick Adapter</strong>
+              <p>Pick up new frameworks &amp; tools rapidly</p>
+            </div>
+            <div class="strength-card">
+              <div class="strength-icon">🤝</div>
+              <strong>Team-Ready</strong>
+              <p>Comfortable in collaborative environments</p>
+            </div>
+            <div class="strength-card">
+              <div class="strength-icon">📚</div>
+              <strong>Strong Foundations</strong>
+              <p>Solid grasp of CS fundamentals &amp; DSA</p>
+            </div>
+          </div>
+          <div class="fresher-tags">
+            <span>🎓 Academic Projects</span>
+            <span>🧠 Quick Learner</span>
+            <span>🤝 Team Collaboration</span>
+            <span>📚 Strong Fundamentals</span>
+            <span>💻 Self-Taught Projects</span>
+            <span>🔥 Eager to Contribute</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-tag">What I've Built</div>
+      <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+      <p class="section-sub">Hands-on Mini-projects that helped me learn and grow as a developer</p>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card tilt-card" id="proj-1">
+          <div class="proj-img-wrap">
+            <img src="project1.png" alt="Solar System Exploration" class="proj-img" />
+            <div class="proj-overlay">
+              <a href="https://jithenderreddy-77.github.io/Solar-System-Exploration/" target="_blank" rel="noopener" class="proj-link" id="proj1-demo">Live Demo ↗</a>
+              <a href="https://github.com/jithenderreddy-77/Solar-System-Exploration" target="_blank" rel="noopener" class="proj-link outline" id="proj1-code">GitHub →</a>
+            </div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-tag">Web Development</span>
+            <h3 class="proj-title">Solar System Explorer</h3>
+            <p class="proj-desc">
+              Designed a responsive, animated Solar System simulation using pure CSS animations
+              and media queries. Ensured cross-browser compatibility and mobile responsiveness,
+              achieving a visually engaging educational tool.
+            </p>
+            <div class="proj-stack">
+              <span>HTML</span><span>CSS</span><span>Responsive Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card tilt-card" id="proj-2">
+          <div class="proj-img-wrap">
+            <img src="project2.png" alt="Drive Mad Game" class="proj-img" />
+            <div class="proj-overlay">
+              <a href="https://super-kringle-072f24.netlify.app" target="_blank" rel="noopener" class="proj-link" id="proj2-demo">Play Now ↗</a>
+              <a href="https://github.com/jithenderreddy-77/jithendermaddrive" target="_blank" rel="noopener" class="proj-link outline" id="proj2-code">GitHub →</a>
+            </div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-tag">Browser Game</span>
+            <h3 class="proj-title">Mad Drive — Browser Obstacle Game</h3>
+            <p class="proj-desc">
+              Developed a browser-based driving game featuring physics-inspired vehicle motion
+              and real-time collision detection logic. Optimized rendering loop to maintain
+              smooth animation performance across devices without external libraries.
+            </p>
+            <div class="proj-stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card tilt-card" id="proj-3">
+          <div class="proj-img-wrap">
+            <img src="project3.png" alt="Hand Gesture Recognition" class="proj-img" />
+            <div class="proj-overlay">
+              <a href="https://cozy-blancmange-c4d617.netlify.app" target="_blank" rel="noopener" class="proj-link" id="proj3-demo">Live Demo ↗</a>
+              <a href="https://github.com/jithenderreddy-77/fun-hand-gesture-website" target="_blank" rel="noopener" class="proj-link outline" id="proj3-code">GitHub →</a>
+            </div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-tag">Interactive Web App</span>
+            <h3 class="proj-title">Gesture Magic — 3D Particle Visualizer</h3>
+            <p class="proj-desc">
+              Built an interactive browser-based 3D particle visualizer supporting template-driven
+              animations, custom object imports, and text-based particle generation. Implemented
+              real-time user controls enabling dynamic adjustment of particle density, speed,
+              and visual effects.
+            </p>
+            <div class="proj-stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-tag">Let's Connect</div>
+      <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+      <p class="section-sub">I'm a fresher eager to start my career. Let's connect and build something great together!</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info" id="contact-info">
+          <div class="contact-item" id="contact-email">
+            <div class="contact-icon">📧</div>
+            <div>
+              <strong>Email</strong>
+              <p>jitendrareddyvari@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Contact</strong>
+              <p>+91-9182656229</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-location">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>Madanapally, Andhra Pradesh</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/jithenderreddy-77" target="_blank" rel="noopener" class="cs-link" id="cs-github">GitHub</a>
+            <a href="https://www.linkedin.com/in/jithender-reddy-reddivari-b61b8b362" target="_blank" rel="noopener" class="cs-link" id="cs-linkedin">LinkedIn</a>
+            <a href="https://x.com/JReddyvari" target="_blank" rel="noopener" class="cs-link" id="cs-twitter">Twitter</a>
+          </div>
+        </div>
+
+        <form class="contact-form tilt-card" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Full Name</label>
+            <input type="text"  id="form-name"    name="name"    placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Email Address</label>
+            <input type="email" id="form-email"   name="email"   placeholder="yourname@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text"  id="form-subject" name="subject" placeholder="Job Opportunity / Collaboration / Other" />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Hi Jithender, I'd love to share / discuss..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="btn-send-msg">
+            <span id="btn-send-text">Send Message 🚀</span>
+          </button>
+          <div class="form-success" id="form-success">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+          <div class="form-error" id="form-error">
+            ⚠️ Please fill in all required fields properly.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── THANK YOU OVERLAY ── -->
+  <div class="ty-overlay" id="ty-overlay">
+    <canvas id="ty-confetti"></canvas>
+    <div class="ty-content">
+      <div class="ty-checkmark">
+        <svg class="ty-check-svg" viewBox="0 0 100 100">
+          <circle class="ty-check-circle" cx="50" cy="50" r="45" />
+          <path class="ty-check-path" d="M30 52 L44 66 L70 36" />
+        </svg>
+      </div>
+      <h2 class="ty-title">Thank You!</h2>
+      <p class="ty-subtitle">Your message has been received</p>
+      <p class="ty-message">I truly appreciate you taking the time to reach out.<br/>I'll review your message and get back to you shortly.</p>
+      <div class="ty-divider"></div>
+      <p class="ty-footer-text">— Jithender Reddy</p>
+      <button class="ty-close-btn" id="ty-close-btn">Continue Exploring ✨</button>
+    </div>
+  </div>
+
+
+
+  <!-- ── DOCUMENT VIEWER OVERLAY ── -->
+  <div class="doc-viewer-overlay" id="doc-viewer-overlay">
+    <div class="doc-viewer-shield" id="doc-viewer-shield"></div>
+    <div class="doc-viewer-container">
+      <div class="doc-viewer-header">
+        <div class="doc-viewer-tabs">
+          <button class="doc-tab active" id="doc-tab-resume" onclick="switchDoc('resume')">📄 Resume</button>
+          <button class="doc-tab" id="doc-tab-cv" onclick="switchDoc('cv')">📋 CV</button>
+        </div>
+        <button class="doc-close-btn" id="doc-close-btn" onclick="closeDocViewer()">✕</button>
+      </div>
+      <div class="doc-viewer-body" id="doc-viewer-body">
+        <div class="doc-watermark">CONFIDENTIAL — VIEW ONLY</div>
+        <div class="doc-content" id="doc-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <a href="#home" class="nav-logo footer-logo">
+        <span class="logo-bracket">&lt;</span>JR<span class="logo-bracket">/&gt;</span>
+      </a>
+      <p class="footer-text">Designed & built by Mr.Jithender Reddy</p>
+      <p class="footer-copy">© 2026 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
